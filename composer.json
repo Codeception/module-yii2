@@ -24,7 +24,7 @@
     },
     "require-dev": {
         "yiisoft/yii2": "dev-master",
-        "yiisoft/yii2-app-advanced": "dev-master",
+        "yiisoft/yii2-app-advanced": "2.0.54",
         "codeception/verify": "^3.0",
         "codeception/module-asserts": ">= 3.0",
         "codeception/module-filesystem": "> 3.0",
